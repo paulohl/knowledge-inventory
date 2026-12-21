@@ -305,11 +305,11 @@ I have refined the supplied evidence, but have not independently verified the or
 
 What I particularly appreciate about these two cases is their juxtaposition: **the same research domain reaching European regulatory analysis and Chinese biomedical research.** That is a much more meaningful story than a citation count alone.
 
----
 
----
 
 Need a hand formatting in proper code:
+
+---
 
 \<script\>  
 /\* \=============================================================  
@@ -322,6 +322,7 @@ Need a hand formatting in proper code:
 const international \= \[  
  {region:'NETHERLANDS',area:'European regulatory policy', symbol:'NL', title:'AI Act and medical-device regulation \- Ministry of Health, Welfare and Sport — Kingdom of the Netherlands', summary:'Research cited in What the AI Act Means for AI Systems Also Covered by the MDR/IVDR, a Dutch regulatory analysis examining the intersection of European artificial intelligence legislation and medical device regulatory frameworks.',  
     status:'DOCUMENTED · REGULATORY AND POLICY CITATION', details:'The regulatory analysis explicitly references Leocadio's research when distinguishing conventional implantable cardiac devices from emerging AI-enabled medical technologies, particularly in determining their applicability under the European AI Act \-- Direct quotation — Page 21, page 21 \- Today, nearly forty years later, such pacemakers—which remain in widespread use—do not fall under the definition of AI as set out in the AI Act. It is anticipated that these types of pacemakers will eventually be replaced by devices featuring AI-driven components. These systems are capable of adapting to the unique needs of individual patients (Leocadio 2023). Such pacemakers, by contrast, do fall within the scope of the AI Act’s definition of AI. \--, Publication January 6, 2025, 79 pages.Significance of impact
+---
 
 Independent citation within a national regulatory analysis addressing the classification and governance of emerging AI-enabled medical technologies under European legislation.
 
@@ -452,12 +453,12 @@ details ul {
 
 It effectively turns each data object into a miniature publishing environment while preserving our original open architecture.
 
----
 
----
+
 
 right below we have the entry for the Chinese Uni, worth improving the text and the code all at once:
 
+---
 Evidence type: Direct textual citation',sources:\[\]},  
     {region:'CHINA',area:'Institutional academic engagement',symbol:'CN',title:'Chinese research institution, The First Affiliated Hospital, Sun Yat-sen University',summary:'Research Progress and Critical Challenges of Bioartificial Kidneys in Renal Replacement Therapy for End-Stage Renal Disease. A dedicated international case for a Chinese institute’s engagement with the research.',status:'Documented',details:'The First Affiliated Hospital, Sun Yat-sen University, Guangzhou, China, in: A Treatment Plan for Medical Innovation Publication January 6, 2025, 79 page. \-- Citation 112: Leocadio, P. Advancements in Implantable Medical Devices: A Comprehensive Analysis of Artificial Intelligence Integration, Adoption, and Applicability in Bio-Tech Innovations. \-- Int. J. Comput. Sci. Inf. Technol. 2024, 15, 1–8.',sources:\[\]}  
 \];  
@@ -466,6 +467,7 @@ const applications \= \[
  {region:'CLOUD & DISTRIBUTED SYSTEMS',area:'Reliability / infrastructure',symbol:'02',title:'AWS fault tolerance and systems research',summary:'AWS research appears in subsequent academic work on microservice resilience and distributed infrastructure.',status:'Citation trail · links to add',details:'Add the Kharkiv Polytechnic microservices research and any confirmed blockchain or distributed-system citations, distinguishing direct citations from general subject overlap.',sources:\[\]},  
  {region:'BIOENGINEERING',area:'Cross-disciplinary research',symbol:'03',title:'Bioartificial systems and renal research',summary:'A 2026 review of implantable bioartificial kidney research provides another avenue for documenting cross-domain scholarly engagement.',status:'Bibliographic verification pending',details:'Add the exact Biomolecules review, citation location, and original publication cited before stating the specific nature of its contribution.',sources:\[\]}  
 \];
+---
 
 Absolutely. I would take this opportunity to standardize the entire section, including the three scientific application cards, so that future maintenance follows a consistent pattern.
 
@@ -784,7 +786,6 @@ I made several deliberate adjustments:
 
 The result should preserve what makes our original architecture so convenient: **the presentation layer remains untouched, while the content layer becomes increasingly sophisticated.**
 
----
 
 ---
 
@@ -800,8 +801,8 @@ We'll fix only the Netherlands entry, leaving China, the application cards, and 
 
 ---
 
----
 
+```
 \<script\>  
 /\* \=============================================================  
    EDIT HERE: ADD OR REVISE ENTRIES. No HTML editing required.  
@@ -940,6 +941,7 @@ const applications \= \[
     \]  
   }  
 \];
+```
 
 Found it\! 😊 The problem is not the Netherlands content. It is the **array structure**.
 
