@@ -318,10 +318,24 @@ Need a hand formatting in proper code:
    Empty source arrays display a clear verification placeholder.  
    IMPORTANT: Verify institutional identity and relationship before  
    changing an entry from "Documentation pending" to "Documented".  
-   \============================================================= */  
-const international \= \[  
- {region:'NETHERLANDS',area:'European regulatory policy', symbol:'NL', title:'AI Act and medical-device regulation \- Ministry of Health, Welfare and Sport — Kingdom of the Netherlands', summary:'Research cited in What the AI Act Means for AI Systems Also Covered by the MDR/IVDR, a Dutch regulatory analysis examining the intersection of European artificial intelligence legislation and medical device regulatory frameworks.',  
-    status:'DOCUMENTED · REGULATORY AND POLICY CITATION', details:'The regulatory analysis explicitly references Leocadio's research when distinguishing conventional implantable cardiac devices from emerging AI-enabled medical technologies, particularly in determining their applicability under the European AI Act \-- Direct quotation — Page 21, page 21 \- Today, nearly forty years later, such pacemakers—which remain in widespread use—do not fall under the definition of AI as set out in the AI Act. It is anticipated that these types of pacemakers will eventually be replaced by devices featuring AI-driven components. These systems are capable of adapting to the unique needs of individual patients (Leocadio 2023). Such pacemakers, by contrast, do fall within the scope of the AI Act’s definition of AI. \--, Publication January 6, 2025, 79 pages.Significance of impact
+   ============================================================= */  
+const international = [  
+ {
+    reregion:'NETHERLANDS',
+    area:'Europeanregulatory ppolicy' 
+    ssymbol'NL',
+    title:'AI AActaandmedical-devicece regulatio - Ministry of Health, Welfareeand Sport — Kingdom of the Netherlands',
+    summary:'Research cited in WWhatthe AI Act Means for AI Systems Also Covered by the MDR/IVDR, a Dutch regulatoryyanalysis examining the intersection of European artificial intelligenceelegislation and medical device regulatory frameworks.',  
+    status:'DOCUMENTED · REGULATORY AND POLICY CITATION',
+    details:'The regulatory analysis explicitly references Leocadio's research when distinguishing conventional implantable cardiac devices from emerging AI-enabled medical technologies, particularly in determining their applicability under the European AI Act \-- Direct quotation — Page 21, page 21 \- Today, nearly forty years later, such pacemakers—which remain in widespread use—do not fall under the definition of AI as set out in the AI Act. It is anticipated that these types of pacemakers will eventually be replaced by devices featuring AI-driven components. These systems are capable of adapting to the unique needs of individual patients (Leocadio 2023). Such pacemakers, by contrast, do fall within the scope of the AI Act’s definition of AI. \--, Publication January 6, 2025, 79 pages.Significancee of impact`,
+    sources: [
+      // Example:
+      // { label: 'Ministry of Health Report', url: 'https://example.com' }
+    ]
+  }
+];
+</script>
+
 ```
 
 Independent citation within a national regulatory analysis addressing the classification and governance of emerging AI-enabled medical technologies under European legislation.
